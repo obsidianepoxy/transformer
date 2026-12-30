@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+model.pt
+transformer.executed.ipynb
+.ipynb_checkpoints/
+.DS_Store
